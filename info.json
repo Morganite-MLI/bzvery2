@@ -1,24 +1,24 @@
 {
-    "name": "bzvery",
-    "version": "0.5.1",
-    "factorio_version": "1.1",
-    "title": "Very BZ",
-    "author": "Brevven",
-    "contact": "",
-    "homepage": "https://forums.factorio.com/viewtopic.php?f=190&t=98515",
+    "name": "bzvery2",
+    "version": "2.0.0",
+    "factorio_version": "2.0",
+    "title": "Very BZ - Legacy",
+    "description": "Mod pack for all my forks of the BZ Mods.",
+    "author": "Brevven, cackling fiend",
+    "homepage": "https://discord.gg/ufvFUJtVwk",
     "dependencies": [
-      "bz-dsr-bridge",
-      "bzaluminum",
-      "bzcarbon",
-      "bzfoundry",
-      "bzlead",
-      "bzsilicon",
-      "bztitanium",
-      "bztungsten",
-      "bzzirconium",
-      "bztin",
-      "bzgas"
-    ],
-    "description": "Mod pack for all BZ Mods including Titanium, Lead, Tungsten, Silicon, Zirconium and more. Turns on some settings by default, but adds nothing new to the game itself."
+      "bzaluminum2",
+      "bzcarbon2",
+      "bzchlorine2",
+      "bzfoundry2",
+      "bzgas2",
+      "bzgold2",
+      "bzlead2",
+      "bzsilicon2",
+      "bztin2",
+      "bztitanium2",
+      "bztungsten2",
+      "bzzirconium2"
+    ]
 }
 
