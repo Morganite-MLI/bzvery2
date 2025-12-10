@@ -7,6 +7,7 @@
     "author": "Brevven, cackling fiend",
     "homepage": "https://discord.gg/ufvFUJtVwk",
     "dependencies": [
+      "base >= 2.0",
       "bzaluminum2",
       "bzcarbon2",
       "bzchlorine2",
@@ -18,7 +19,8 @@
       "bztin2",
       "bztitanium2",
       "bztungsten2",
-      "bzzirconium2"
+      "bzzirconium2",
+      "! space-age"
     ]
 }
 
